@@ -1,0 +1,5 @@
+/* Design system and application styles. Entry point imported from main.tsx. */
+@import './tokens.css';
+@import './shell.css';
+@import './files.css';
+@import './overlays.css';
